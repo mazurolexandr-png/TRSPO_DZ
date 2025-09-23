@@ -81,6 +81,7 @@ public class MonteCarloPi {
             end = System.currentTimeMillis();
             System.out.printf("%2d потоків: pi ≈ %.6f, час = %.4f c%n",
                     nThreads, piParallel, (end - start) / 1000.0);
+
         }
     }
 }
