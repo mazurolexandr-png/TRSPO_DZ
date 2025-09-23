@@ -1,8 +1,6 @@
 import java.util.Random;
 
 public class MonteCarloPi {
-
-    // Завдання для потоку
     static class Worker extends Thread {
         private final int nPoints;
         private int inside;
